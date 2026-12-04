@@ -27,6 +27,7 @@ And besides, who's going to take care of this little loaf of bread if she doesn'
 Anyway, I hope this makes you smile, even for just a little while. No pressure to feel better immediately. Just take things one step at a time.
 
 TAKE CARE ALWAYS!! And please be kind to yourself, little loaf of bread.
+
 MIHH LABB YOHHH!!
 
 From,
