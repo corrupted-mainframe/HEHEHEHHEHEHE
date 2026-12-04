@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For you</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- CodePen: paste only what is between <main> and </main> into the HTML pane -->
+<main class="app">
+
+  <!-- SLIDE 1: Opening screen -->
+  <section class="slide slide-1 is-active" id="slide1" aria-hidden="false">
+    <h1 class="hello">HEWWOOOO</h1>
+    <button class="press-btn" id="pressBtn" type="button">PRISS ETT</button>
+  </section>
+
+  <!-- SLIDE 2: The letter -->
+  <section class="slide slide-2" id="slide2" aria-hidden="true">
+    <canvas class="flower" id="flower" aria-hidden="true"></canvas>
+
+    <!-- Gift icon (now also opens Slide 3) -->
+    <button class="gift-btn" id="giftBtn" type="button" aria-label="Open the gift">
+      <canvas class="gift" id="gift" width="11" height="11" aria-hidden="true"></canvas>
+    </button>
+
+    <article class="letter" id="letter" tabindex="0" aria-label="Letter">
+      <p class="letter-text" id="letterText"></p>
+    </article>
+  </section>
+
+  <!-- SLIDE 3: Menu -->
+  <section class="slide slide-3" id="slide3" aria-hidden="true">
+    <h2 class="menu-title">Doh yoh want toh see?</h2>
+    <div class="menu-btns">
+      <button class="press-btn menu-btn" id="watBtn" type="button">WAT I SEE WHEN IM WITH YOH</button>
+      <button class="press-btn menu-btn" id="backBtn" type="button">Go back to the letter</button>
+    </div>
+  </section>
+
+  <!-- SLIDE 4: Cinematic pixel-art player -->
+  <section class="slide slide-4" id="slide4" aria-hidden="true">
+    <div class="cine-wrap" id="cineWrap">
+      <div class="stage">
+        <canvas id="cine" width="320" height="180" aria-label="Pixel-art animation"></canvas>
+        <div class="caption" id="caption" aria-live="polite"></div>
+      </div>
+      <div class="ctl">
+        <input class="seek" id="seek" type="range" min="0" max="1000" value="0" aria-label="Progress">
+        <span class="time" id="timeNow">0:00 / 0:30</span>
+      </div>
+      <audio id="song" preload="auto"></audio>
+    </div>
+  </section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
